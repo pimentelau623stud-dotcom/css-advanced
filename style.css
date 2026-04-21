@@ -1,0 +1,77 @@
+/* --- Step 4: Base Styles (Mobile-First) --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    padding: 1rem;
+}
+
+header, footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-bottom: 1rem;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background: #444;
+    padding: 1rem;
+    margin-bottom: 1rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 0 1rem;
+}
+
+/* --- Step 6: Grid Container Setup --- */
+.grid-container {
+    display: grid;
+    gap: 1rem;
+    /* Default: 1 column for mobile */
+    grid-template-columns: 1fr; 
+}
+
+.card {
+    background: #f4f4f4;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* --- Step 5: Media Queries --- */
+
+/* Tablet View (768px and up) */
+@media (min-width: 768px) {
+    .grid-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    }
+    
+    body {
+        font-size: 1.1rem;
+    }
+}
+
+/* Desktop View (1024px and up) */
+@media (min-width: 1024px) {
+    .grid-container {
+        grid-template-columns: repeat(4, 1fr); /* 4 columns */
+        max-width: 1200px;
+        margin: 0 auto; /* Center the layout */
+    }
+
+    header {
+        padding: 4rem;
+    }
+}
